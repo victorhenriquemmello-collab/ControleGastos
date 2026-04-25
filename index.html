@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Controle Financeiro</h2>
+
+        <div class="balance-card">
+            <h4>Seu Saldo</h4>
+            <h1 id="balance">R$ 0.00</h1>
+        </div>
+
+        <div class="summary-container">
+            <div class="inc-exp-box">
+                <h4>Entradas</h4>
+                <p id="money-plus" class="money plus">+ R$ 0.00</p>
+            </div>
+            <div class="inc-exp-box">
+                <h4>Saídas</h4>
+                <p id="money-minus" class="money minus">- R$ 0.00</p>
+            </div>
+        </div>
+
+        <h3>Histórico</h3>
+        <ul id="transactions" class="transactions-list"></ul>
+
+        <h3>Nova Transação</h3>
+        <form id="form">
+            <div class="form-control">
+                <label for="text">Descrição</label>
+                <input type="text" id="text" placeholder="Ex: Salário, Almoço..." required />
+            </div>
+            <div class="form-control">
+                <label for="amount">Valor (positivo para entrada, negativo para saída)</label>
+                <input type="number" step="0.01" id="amount" placeholder="Ex: 2500 ou -50" required />
+            </div>
+            <button class="btn-submit">Adicionar Transação</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

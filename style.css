@@ -1,0 +1,74 @@
+:root {
+    --green: #2ecc71;
+    --red: #e74c3c;
+    --dark: #333;
+}
+
+body {
+    background-color: #669668;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container { width: 400px; }
+
+.balance-card { background-color: beige; border-radius: 20px; text-align: center; margin-bottom: 20px;}
+
+.summary-container {
+    display: flex;
+    justify-content: space-between;
+    background: beige;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    margin-bottom: 20px;
+}
+
+.money.plus { color: var(--green); }
+.money.minus { color: var(--red); }
+
+.transactions-list { list-style: none; padding: 0; }
+
+.transactions-list li {
+    background: beige;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-right: 5px solid;
+    border-radius: 10px;
+    position: relative;
+}
+
+li.plus { border-color: var(--green); }
+li.minus { border-color: var(--red); }
+
+.delete-btn {
+    cursor: pointer;
+    background-color: #e74c3c;
+    border: 0;
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 5px;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translate(-100%, -50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+li:hover .delete-btn { opacity: 1; }
+
+.btn-submit {
+    background: rgb(17, 41, 17);
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+}
